@@ -36,6 +36,7 @@ Simplemente agregue lo siguiente a su `Podfile` nivel superior o dentro del obje
 `target 'PROYECTO' do`
    
 `pod 'Firebase/Core' #<-- add this line`
+`pod 'Firebase/Messaging', '~> 5.11.0'` #<-- add this line`
 
 Luego solo ejecuta `pod install`
 
