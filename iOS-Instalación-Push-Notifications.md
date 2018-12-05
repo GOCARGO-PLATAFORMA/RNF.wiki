@@ -53,9 +53,18 @@ Este error se ocasiona cuando porque este **target** se encuentra repetido, come
 
 ### 4. Certificados de configuración
 Siga las instrucciones en la [documentación de Firebase](https://firebase.google.com/docs/cloud-messaging/ios/certs) sobre cómo configurar sus certificados APN con FCM.  
+-Cómo crear un ID de app y  
+-Crea el perfil de aprovisionamiento.
 
 ### Habilitar las capacidades (capabilities)
 En Xcode, habilita las siguientes capacidades:
 
 1) Notificaciones Push 
 2) Modos de fondo> Notificaciones remotas
+
+## Finish
+Por ultimo prueba en tu dispositivo con el comando: `react-native run-ios --device "iPhone de Edwin"`  porque
+es probable que tu **emulador** no funcionen correctamente con las notificaciones.
+
+
+## Continua con la implementación
