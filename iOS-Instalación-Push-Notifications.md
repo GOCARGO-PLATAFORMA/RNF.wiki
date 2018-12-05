@@ -55,7 +55,10 @@ Este error se ocasiona cuando porque este **target** se encuentra repetido, come
 ### 4. Certificados de configuración
 Siga las instrucciones en la [documentación de Firebase](https://firebase.google.com/docs/cloud-messaging/ios/certs) sobre cómo configurar sus certificados APN con FCM.  
 -Cómo crear un ID de app y  
--Crea el perfil de aprovisionamiento.
+-Crea el perfil de aprovisionamiento.  
+  
+Luego de esto, en configuración del proyecto de Firebase>Mensajeria en la nube  
+Debes subir la Clave de autenticación de APNs descargada.
 
 ### Habilitar las capacidades (capabilities)
 En Xcode, habilita las siguientes capacidades:
