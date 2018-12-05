@@ -26,14 +26,26 @@ Se recomienda agregar la línea dentro del método ANTES de crear el RCTRootView
 ### 3. Instalando Firebase
 
 Firebase recomienda utilizar **Cocoapods** para instalar el SDK de Firebase.  
-Sigue las instrucciones para instalar Cocoapods y crea tu Podfile [aquí](https://firebase.google.com/docs/ios/setup#add_the_sdk).
+Sigue las instrucciones para instalar Cocoapods y crea tu Podfile.
+
+cd ios directory
+`pod init`
 
 Simplemente agregue lo siguiente a su `Podfile` nivel superior o dentro del objetivo principal del proyecto:   
-   
-`# Required by RNFirebase`  
-`pod 'Firebase/Core', '~> 5.11.0'`
 
-Reactiva la instalación nativa de Firebase Instalación recomendada
+`target 'PROYECTO' do`
+   
+`pod 'Firebase/Core' #<-- add this line`
+
+Luego solo ejecuta `pod install`
+
+**Atención**  
+Puede que te ocurra un error de este tipo: 
+
+`Analyzing dependencies`  
+`[!] The target 'PROYECTO-tvOSTests' is declared twice.`  
+
+Este error se ocasiona cuando porque este **target** se encuentra repetido, comenta la segunda coincidencia que encuentres.
 
 **Link React Native Firebase (Recomendado) Correr:**
 
@@ -42,7 +54,7 @@ Reactiva la instalación nativa de Firebase Instalación recomendada
 ### 4. Certificados de configuración
 Siga las instrucciones en la [documentación de Firebase](https://firebase.google.com/docs/cloud-messaging/ios/certs) sobre cómo configurar sus certificados APN con FCM.  
 
-### Habilitar las capacidades
+### Habilitar las capacidades (capabilities)
 En Xcode, habilita las siguientes capacidades:
 
 1) Notificaciones Push 
